@@ -1,44 +1,8 @@
-# Zanexnet
 <!DOCTYPE html>
 <html lang="fa">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>پایا سیستم</title>
-  <style>
-    body {
-      font-family: sans-serif;
-      background: #0d0d0d;
-      color: #fff;
-      text-align: center;
-      padding: 60px 20px;
-      direction: rtl;
-    }
-    .card {
-      max-width: 450px;
-      margin: auto;
-      background: #1a1a1a;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 0 15px rgba(0,255,255,0.3);
-    }
-    h1 {
-      color: cyan;
-      margin-bottom: 10px;
-    }
-    p {
-      margin: 12px 0;
-      line-height: 1.8;
-    }
-    a {
-      color: #00ffff;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    a:hover {
-      color: #00ccff;
-    }
-  </style>
 </head>
 <body>
   <div class="card">
